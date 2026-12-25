@@ -14,6 +14,8 @@
   &nbsp;·&nbsp;
   <a href="https://youtu.be/I5ZKS3Lbicg">📺&nbsp; 看 demo 影片</a>
   &nbsp;·&nbsp;
+  <a href="https://youtube.com/shorts/AmtVsL6ilak">🎬&nbsp; 一分鐘短片</a>
+  &nbsp;·&nbsp;
   <a href="README.md">🇬🇧&nbsp; English</a>
 </p>
 
