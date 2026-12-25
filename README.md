@@ -14,6 +14,8 @@
   &nbsp;·&nbsp;
   <a href="https://youtu.be/I5ZKS3Lbicg">📺&nbsp; Watch the demo</a>
   &nbsp;·&nbsp;
+  <a href="https://youtube.com/shorts/I0WM9lBk4vU">🎬&nbsp; One-minute film</a>
+  &nbsp;·&nbsp;
   <a href="README.zh-TW.md">🇹🇼&nbsp; 繁體中文</a>
 </p>
 
