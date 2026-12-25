@@ -1,4 +1,8 @@
-<h1 align="center">🤟 Signer</h1>
+<p align="center">
+  <img src="samples/express/public/demos/signer/icon.svg" width="160" alt="Signer 圖示：張開的手，掌心是微笑的對話泡泡">
+</p>
+
+<h1 align="center">Signer</h1>
 
 <p align="center">
   <strong>用你自己的手勢，讓 Perxona avatar 替你開口。</strong><br>

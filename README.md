@@ -1,4 +1,8 @@
-<h1 align="center">🤟 Signer</h1>
+<p align="center">
+  <img src="samples/express/public/demos/signer/icon.svg" width="160" alt="Signer icon: an open hand whose palm is a smiling speech bubble">
+</p>
+
+<h1 align="center">Signer</h1>
 
 <p align="center">
   <strong>Your own gestures, spoken by a Perxona avatar.</strong><br>
