@@ -90,7 +90,7 @@ await rm(OUT, { recursive: true, force: true });
 await mkdir(join(OUT, "api", "motions"), { recursive: true });
 
 for (const file of await readdir(SRC)) {
-  if (file.endsWith(".js") || file.endsWith(".css")) await copyFile(join(SRC, file), join(OUT, file));
+  if (/\.(js|css|svg)$/.test(file)) await copyFile(join(SRC, file), join(OUT, file));
 }
 
 const write = (p, data) => writeFile(join(OUT, p), JSON.stringify(data));
